@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292110392993",
+    "project_id": "mybubbly",
+    "storage_bucket": "mybubbly.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292110392993:android:6201c7995326da3867dae0",
+        "android_client_info": {
+          "package_name": "com.example.bubbly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPFyXUPQG9SMWj8jRsN9UHZPVCEhUwmSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
